@@ -30,12 +30,13 @@ I’m known as Yan Lu (陆言), where Lu is my last name, or Robin Lu where Robi
  - IP Generators
    - [ADPLL/DLL](https://github.com/luyanaa/adpll_gen), [SerDes](https://github.com/luyanaa/OpenSERDES), [ADC](https://github.com/luyanaa/saradc_auto), [DAC](https://github.com/luyanaa/dac-generator), [SRAM/eDRAM/ROM](https://github.com/luyanaa/OpenRAM), [SDRAM/DDR1/DDR2 PHY](https://github.com/luyanaa/ddr-phy)
    - [ALIGN porting](https://github.com/luyanaa/ALIGN-public)
-   - [OpenSPARC T1 Modern Bootstrap](https://github.com/luyanaa/t1), [IBM A2-based Core Generator](https://github.com/luyanaa/a2i)
+   - [OpenSPARC T1 Modern Bootstrap](https://github.com/luyanaa/t1), [IBM A2-based Core Generator](https://github.com/luyanaa/a2i), [Xuantie C906 Refactor with RVV 1.0.0 and RVP](https://github.com/luyanaa/openc906)
    - [To Tapeout a LiteX SoC](https://github.com/luyanaa/litex-tapeout)
  - PDKs
    - Japan: [Tokai Rika TR-1um](https://github.com/luyanaa/TR10), [OpenRule1um](https://github.com/luyanaa/OR1), [minimalfab SOI-CMOS 6um](https://github.com/luyanaa/ICPS2023_5)
    - China: [Zhejiang icsprout55](https://github.com/luyanaa/icsprout55-pdk)
    - Europe: [IMB-CNM CNM25](https://github.com/luyanaa/CNM25)
+   - Korea: [ETRI 0.5um](https://github.com/luyanaa/ETRI050)
  - FPGA
    - Xi'An Intelligence Silicon FPGAs: [xist](https://github.com/luyanaa/apicula), [nextpnr](https://github.com/luyanaa/nextpnr)
  - HPC
